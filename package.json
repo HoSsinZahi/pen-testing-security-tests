@@ -1,0 +1,24 @@
+{
+  "name": "pen-testing-security-tests",
+  "version": "1.0.0",
+  "description": "Safe CommonJS Node.js penetration testing learning project with mock scanning, auth, reporting, and tests.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --runInBand",
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "demo": "node -e \"require('./src/solve').solve().then((result) => console.log(JSON.stringify(result, null, 2))).catch((error) => { console.error(error); process.exit(1); })\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  }
+}
